@@ -1,5 +1,7 @@
 # noop-gestures
 
+https://github.com/user-attachments/assets/e8dd8bff-2998-4ca5-9533-e4ee698b6af6
+
 Turn WHOOP 4.0 wrist motion over BLE into desktop actions for [niri](https://github.com/YaLTeR/niri) and Wayland (`ydotool`, `playerctl`, etc.).
 
 ## Gestures
